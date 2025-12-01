@@ -18,6 +18,7 @@ Sistem ini dirancang berdasarkan pemodelan berorientasi objek yang membagi hak a
 
 ### Use Case Diagram
 ![Use Case Diagram](assets/usecase_diagram.png)
+
 *Gambar: Visualisasi hak akses antara Staff dan Admin.*
 
 ---
@@ -36,6 +37,7 @@ Sistem ini dirancang berdasarkan pemodelan berorientasi objek yang membagi hak a
     * **Tambah Barang (F-08):** Mendaftarkan produk baru ke dalam sistem.
     * **Edit Barang (F-09):** Memperbarui nama atau harga produk.
     * **Hapus Barang (F-10):** Menghapus produk yang sudah tidak dijual (*discontinued*).
+* **Simpan & Keluar (F-11):** Menyimpan data ke dalam dua file output yaitu `output_items.txt` dan `output_transactions.txt` sebelum keluar dari aplikasi.
 
 ---
 
@@ -43,6 +45,7 @@ Sistem ini dirancang berdasarkan pemodelan berorientasi objek yang membagi hak a
 Struktur kode dibangun menggunakan prinsip OOP dengan relasi antar-kelas sebagai berikut:
 
 ![Class Diagram UML](assets/class_diagram.png)
+
 *Gambar: Hubungan antara InventoryManager, Item, dan Transaction.*
 
 ---
@@ -112,6 +115,7 @@ TransID | ItemID | Nama | Tipe | Qty | Total Uang | Tanggal
 
 ### Menu Utama & Pemilihan Role
 ![Antarmuka Pemilihan Role](assets/pemilihan_role.png)
+
 ![Antarmuka Menu Utama](assets/main_menu.png)
 
 ### View Inventory
